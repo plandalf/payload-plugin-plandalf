@@ -4,10 +4,10 @@ Add a Buy button, an inline Checkout or a Deadline timer to a Payload page. Sell
 
 ## Install
 
-Use Payload 3.97+, Next.js 16.4.5+ with the App Router and React 19. Use matching versions of Payload and its official packages. Download `payload-plugin-plandalf-1.0.0.tgz` from the [latest release](https://github.com/plandalf/payload-plugin-plandalf/releases/latest) into your app's folder and run this there. The setup guide with screenshots is at [plandalf.com/docs/websites/payload](https://plandalf.com/docs/websites/payload).
+Use Payload 3.97+, Next.js 16.4.5+ with the App Router and React 19. Use matching versions of Payload and its official packages. Run this in your app's folder. The setup guide with screenshots is at [plandalf.com/docs/websites/payload](https://plandalf.com/docs/websites/payload).
 
 ```sh
-npm install ./payload-plugin-plandalf-1.0.0.tgz
+npm install payload-plugin-plandalf
 ```
 
 Add the plugin to your Payload config. Use either or both of these field placements. Keep existing plugins, fields and editor features.
