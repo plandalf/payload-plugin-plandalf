@@ -1,0 +1,51 @@
+{
+  "name": "payload-plugin-plandalf",
+  "version": "1.0.0",
+  "description": "Buy buttons, inline Checkouts and Deadline timers for Payload and Next.js",
+  "license": "MIT",
+  "keywords": [
+    "payload-plugin",
+    "payloadcms",
+    "plandalf"
+  ],
+  "type": "module",
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "logo.png"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./rsc": {
+      "types": "./dist/exports/rsc.d.ts",
+      "import": "./dist/exports/rsc.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test tests/*.mjs",
+    "lint": "eslint src"
+  },
+  "peerDependencies": {
+    "next": "^16.4.5",
+    "payload": "^3.97.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@next/eslint-plugin-next": "16.5.0",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "eslint": "^10",
+    "happy-dom": "^20.14.6",
+    "typescript": "^5.9",
+    "typescript-eslint": "^8.70.0"
+  },
+  "engines": {
+    "node": "^22.23.5 || ^24.22.3 || >=26.13.1"
+  }
+}
